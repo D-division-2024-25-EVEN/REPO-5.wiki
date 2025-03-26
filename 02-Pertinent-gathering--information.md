@@ -3,7 +3,8 @@
 
      Electromechanical toys have gained important significance because they can integrate education,entertainment, and technology innovation into one. Electromechanical toys are not merely toys that are entertaining; they are developmental,education,and cognitive, which makes benefecial to both both children and adults.
 
-    *  The need of electromechanical toys:
+
+    * The need of Electromechanical toys :
 
 1. Traditional static toys are being replaced by smart, interactive, and dynamic toys that engage users more effectively.
 2. Can assist in hand-eye coordination, sensory development, and emotional connection through interaction.
@@ -48,8 +49,6 @@
     Transformational toys are a sub-category of electromechanical toys that change form, function, or purpose based on user interaction or programmed mechanisms. These toys have gained popularity due to their versatility, educational value, and ability to enhance creativity and problem-solving skills.
 
  * What Are Transformational Toys?
-
-       Transformational toys are designed to shift between different states, forms, or modes of play. They can involve:
 
            1. Mechanical transformations (e.g., a car turning into a robot).
 
