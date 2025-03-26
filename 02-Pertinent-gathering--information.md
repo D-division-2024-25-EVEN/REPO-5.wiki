@@ -1,5 +1,5 @@
  # What are Electromechanical Toys:
-     Electromechanical toys have gained important significance because they can integrate education, entertainment, and technology innovation into one. Electromechanical toys are not merely toys that are entertaining; they are developmental, educational, and cognitive, which makes them beneficial to both children and adults.
+     Electromechanical toys have gained important significance because they can integrate education,entertainment, and technology innovation into one. Electromechanical toys are not merely toys that are entertaining; they are developmental,education,and cognitive, which makes benefecial to both both children and adults.
 
     ## THE NEED OF ELECTROMECHANICAL TOYS:
 
@@ -22,16 +22,23 @@
    ## WORKING PRINCIPLES OF ELECTROMECHANICAL TOYS:
 
 1.Power Activation
+
 2.Control System
+
 3.Mechanical Actuation
+
 4.User Interaction
+
 5.Obstacle Detection & Response
 
   ## CATEGORIES OF ELECTROCHEMICAL TOYS:
 
 1.Remote-Controlled Toys: Cars, robots, helicopters.
+
 2.Interactive Learning Toys: STEM kits, robotic kits.
+
 3.Musical & Dancing Toys: Dancing dolls, light-up toys.
+
 4.Self-Operating Toys: Wind-up or sensor-based movement toys.
 
 ##         TRANSFORMATION CAR:
