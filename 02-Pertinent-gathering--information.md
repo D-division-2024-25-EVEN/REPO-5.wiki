@@ -1,7 +1,8 @@
+
  # What are Electromechanical Toys:
 
 
-     Electromechanical toys have gained a varied range of intrests through it's innovation and high tech adaptability. As they are not just for fun but to explore all kinds of creative and scientific ways about life.
+    *  Electromechanical toys have gained a varied range of intrests through it's innovation and high tech adaptability. As they are not just for fun but   to explore all kinds of creative and scientific ways about life.
 
 1. Traditional static toys are being replaced by smart, interactive, and dynamic toys that engage users more effectively.
 2. Can assist in hand-eye coordination, sensory development, and emotional connection through interaction.
