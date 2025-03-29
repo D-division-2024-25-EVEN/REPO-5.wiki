@@ -26,6 +26,15 @@
 
 ![Screenshot 2025-03-27 001005](https://github.com/user-attachments/assets/92ef7803-1f17-415b-9258-e69f463d35aa)
 
+## Subsystems Identified 
+| SL. No. | Subsystem                 |
+|---------|---------------------------|
+| 1       | TRANSFORMATION MECHANISM |
+| 2       | POWER SUPPLY             |
+| 3       | OBSTACLE DETECTION       |
+| 4       | CONTROL SYSTEM           |
+
+
 
 
 
