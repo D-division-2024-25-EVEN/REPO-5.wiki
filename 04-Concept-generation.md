@@ -1,11 +1,16 @@
 ## LIST OF FUNCTIONS(User and designer perspective) 
 
-* Transformation Mechanism 
-* Power Supply
-* Obstacle Detection
-* Control System 
-* Material Selection
-* Educational and Fun Interactivity
+# Functions of Transformable RoboCar
+
+| #  | Functions from User Perspective      | Functions from Designer Perspective                      |
+|----|--------------------------------------|----------------------------------------------------------|
+| 1  | Control Mode                        | Intuitive remote control & app with simple buttons      |
+| 2  | Features for diverse usage          | Lithium-ion battery with USB-C charging port            |
+| 3  | Avoids crashes and protects itself  | LED for customizable lighting effects                   |
+| 4  | Power Supply                        | Obstacle Detection                                      |
+| 5  | Multi-mode Operation                | Material Selection                                      |
+| 6  | Transformative                      | Inbuilt Speaker                                         |
+
 
 
 ## FUNCTION TREE
