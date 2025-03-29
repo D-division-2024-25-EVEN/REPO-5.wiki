@@ -1,6 +1,6 @@
 ## LIST OF FUNCTIONS(User and designer perspective) 
 
-# Functions of Transformable RoboCar
+
 
 | #  | Functions from User Perspective      | Functions from Designer Perspective                      |
 |----|--------------------------------------|----------------------------------------------------------|
