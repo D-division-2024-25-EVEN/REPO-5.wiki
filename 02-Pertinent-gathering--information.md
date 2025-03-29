@@ -15,6 +15,13 @@
 2.Unlike passive screen time (TV, mobile games), these toys encourage physical activity and engagement.
 3.Encourages fine motor skills development in children.
 
+
+## Links for Reference
+
+1. https://youtu.be/vOTkxDtlzN0?si=foSLJvJYOGiIGylQ
+2. https://youtube.com/shorts/22m0a5HVquM?si=AtnLG92Mz9WmROLA
+3. https://youtube.com/shorts/xX3AHwJHjuE?si=P8uMdOTjTjyZzzGG
+
   *  Key components:
 
 1. Mechanical Components 
