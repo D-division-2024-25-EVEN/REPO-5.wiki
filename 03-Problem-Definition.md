@@ -10,7 +10,7 @@ _An electromechanical transformable RoboCar that shifts between car and robot mo
 |----|---------------------------------------------------|---------------------------------------------------------|-----------|----------|------------|
 | 1  | Can you develop a toy based on specific user needs and age groups? | Yes (5-10)                                             | ✅        |          |            |
 | 2  | Durability of the toy?                            | 1 year                                                  |           |          | ✅         |
-| 3  | What are the estimated costs for development?    | 3000                                                   | ✅        |          | ✅         |
+| 3  | What are the estimated costs for development?    | 3000                                                   |       |          | ✅         |
 | 4  | Should the toy be remotely controlled or have smart capabilities? | Yes, remotely controlled                              |           | ✅       |            |
 | 5  | Colour of the toy                                | Black and red                                          |           |          | ✅         |
 | 6  | What is your estimated timeline for development and delivery? | 2 months                                          |         |          | ✅         |
