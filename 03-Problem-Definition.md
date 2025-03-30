@@ -13,7 +13,7 @@ _An electromechanical transformable RoboCar that shifts between car and robot mo
 | 3  | What are the estimated costs for development?    | 3000                                                   | ✅        |          | ✅         |
 | 4  | Should the toy be remotely controlled or have smart capabilities? | Yes, remotely controlled                              |           | ✅       |            |
 | 5  | Colour of the toy                                | Black and red                                          |           |          | ✅         |
-| 6  | What is your estimated timeline for development and delivery? | 2 months                                          | ✅        |          | ✅         |
+| 6  | What is your estimated timeline for development and delivery? | 2 months                                          |         |          | ✅         |
 | 7  | What other features to be added?                | Should contain some educational and interactive contents with obstacle detection |           | ✅       |            |
 | 8  | Weight range of the toy                         | Less than 3 kg                                         |       |          | ✅         |
 | 9  | Operate efficiently with minimal power consumption | Yes                                                  | ✅        |          |          |
