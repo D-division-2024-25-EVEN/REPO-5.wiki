@@ -15,14 +15,14 @@ _An electromechanical transformable RoboCar that shifts between car and robot mo
 | 5  | Colour of the toy                                | Black and red                                          |           |          | ✅         |
 | 6  | What is your estimated timeline for development and delivery? | 2 months                                          | ✅        |          | ✅         |
 | 7  | What other features to be added?                | Should contain some educational and interactive contents with obstacle detection |           | ✅       |            |
-| 8  | Weight range of the toy                         | Less than 3 kg                                         | ✅        |          | ✅         |
-| 9  | Operate efficiently with minimal power consumption | Yes                                                  | ✅        |          | ✅         |
-| 10 | Cost-effective                                  | Yes                                                   | ✅        |          | ✅         |
-| 11 | Use of eco-friendly materials                   | Yes                                                   | ✅        |          | ✅         |
-| 12 | Rechargeable power supply                      | Yes                                                   | ✅        |          | ✅         |
+| 8  | Weight range of the toy                         | Less than 3 kg                                         |       |          | ✅         |
+| 9  | Operate efficiently with minimal power consumption | Yes                                                  | ✅        |          |          |
+| 10 | Cost-effective                                  | Yes                                                   | ✅        |          |         |
+| 11 | Use of eco-friendly materials                   | Yes                                                   | ✅        |          |         |
+| 12 | Rechargeable power supply                      | Yes                                                   | ✅        |          |         |
 | 13 | Multi-mode operation                           | Based on user input, different interactions required  |           | ✅       |            |
-| 14 | Should be lightweight and easy to handle       | Use of lightweight materials for building            | ✅        |          | ✅         |
-| 15 | It should ensure child safety                  | Yes                                                   | ✅        |          | ✅         |
+| 14 | Should be lightweight and easy to handle       | Use of lightweight materials for building            | ✅        |          |        |
+| 15 | It should ensure child safety                  | Yes                                                   | ✅        |          |         |
 
 
 
